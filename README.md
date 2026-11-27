@@ -1,4 +1,4 @@
-# TypeWise
+# CS50 Final Project: TypeWise
 A command-line flashcard revision tool built using Python and SQLite that helps users memorise text by creating a typing test using your flashcards, with timing and accuracy tracking across several game modes.
  
 ## Features:
